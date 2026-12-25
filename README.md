@@ -45,3 +45,14 @@ Developer
 Emmanuel Chibuike Duru
 
 Junior AI Automation Developer
+## Project Architecture
+
+The system connects n8n, Airtable and Telegram to automate gym membership management.
+
+- *n8n:* Coordinates the registration and membership tracking workflow.
+- *Airtable:* Stores member details and membership records.
+- *Telegram:* Sends membership renewal notifications.
+
+## Workflow Screenshot
+
+![Gym Registration Membership Workflow](gym-registration-membership-workflow.png)
